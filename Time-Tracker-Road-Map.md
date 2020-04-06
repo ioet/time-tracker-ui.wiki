@@ -14,6 +14,6 @@ The application needs to provide the following functionalities:
 # Timeframe
 The product construction is going to have different stages, each stage is intended to provide value for the product and it can be immediately tested and used by end-users. The following diagram shows the milestones that have been created for the product:
 
-
+[[/assets/images/roadmap/timeframe.png|timeframe]]
 
 Lucidchart diagram available [in this link.](https://www.lucidchart.com/documents/edit/7f1fdad0-bbf4-4df0-89d5-89ea2a660a30?shared=true&)
