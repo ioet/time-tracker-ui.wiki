@@ -1,3 +1,4 @@
+[Original document](https://docs.google.com/document/d/1K0zSzsMnMPqAZcRCgF5eaWKQGLfBZGj7KzHlitKmckA/edit#heading=h.ar5kk4gx6186)
 # OVERVIEW
 Time tracker is an application intended to help ioet members to  keep track of the activities they do during the work day. It is currently being built and one of the requirements this application has is that it must be secured so that only allowed members are able to use it. This document proposes a mechanism for securing this application.
 # GOALS
