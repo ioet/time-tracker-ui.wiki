@@ -19,15 +19,15 @@ Infrastructure people are the target of this document due to this document descr
 
 ## Authentication/Authorization set-up guide
 
-The set-up process mainly involves this steps:
+The set-up process mainly involves these steps:
 
 - [Azure AD B2C directory creation](https://github.com/ioet/time-tracker-ui/wiki/Authentication-and-authorization-setup#azure-ad-b2c-directory-creation).
 - [Create a new google application](https://github.com/ioet/time-tracker-ui/wiki/Authentication-and-authorization-setup#create-a-new-google-application).
 - [Configure Google as Identity provider for Azure AD B2C](https://github.com/ioet/time-tracker-ui/wiki/Authentication-and-authorization-setup#configure-google-as-identity-provider-for-azure-ad-b2c).
 - [Creating a new app into Azure AD B2C](https://github.com/ioet/time-tracker-ui/wiki/Authentication-and-authorization-setup#creating-a-new-app-into-azure-ad-b2c).
-- [Create implicit grant flow in Azure Active Directory B2C](https://github.com/ioet/time-tracker-ui/wiki/Authentication-and-authorization-setup#create-implicit-grant-flow-in-azure-active-directory-b2c).
+- [Create implicit grant flow in Azure AD B2C](https://github.com/ioet/time-tracker-ui/wiki/Authentication-and-authorization-setup#create-implicit-grant-flow-in-azure-ad-b2c).
 
-### Azure AD B2C directory creation
+#### Azure AD B2C directory creation
 
 
 1. Sign in to the Azure portal. Sign in with an Azure account that's been assigned at least the Contributor role within the subscription or a resource group within the subscription.
@@ -69,7 +69,7 @@ Select the Directory + subscription filter in the top menu of the Azure portal, 
 
 > -  Reference : https://docs.microsoft.com/en-us/azure/active-directory-b2c/tutorial-create-tenant
 
-### Create a new Google application
+#### Create a new Google application
 To use a Google account as an identity provider in Azure Active Directory B2C (Azure AD B2C), you need to create an application in your Google Developers Console. If you don't already have a Google account you can sign up [here](https://accounts.google.com/SignUp).
 
 1. Sign in to the Google Developers Console with your Google account credentials.
@@ -87,11 +87,12 @@ To use a Google account as an identity provider in Azure Active Directory B2C (A
 > - This section was configured by Roland Alden, so is he who has the **Client ID** and **Client secret**
 > - Reference : https://docs.microsoft.com/en-us/azure/active-directory-b2c/identity-provider-google
 
-### Configure Google as Identity provider for Azure AD B2C
+#### Configure Google as Identity provider for Azure AD B2C
 1. Sign in to the [Azure portal](https://portal.azure.com/#home).
 2. Make sure you're using the directory that contains your Azure AD B2C tenant by selecting the Directory + subscription filter in the top menu and choosing the directory that contains your tenant.
 <p/>
 <img width="400" src="/ioet/time-tracker-ui/wiki/auth/assets/9.png">
+
 3. Choose **All services** in the top-left corner of the Azure portal, search for and select Azure AD B2C.
 [[assets/10.png]]
 4. Select **Identity providers**, then select Google.
@@ -107,13 +108,14 @@ Select **Save**.
 
 > - Reference : https://docs.microsoft.com/en-us/azure/active-directory-b2c/identity-provider-google
 
-### Creating a new app into Azure AD B2C
+#### Creating a new app into Azure AD B2C
 
 1. Sign in to the [Azure portal](https://portal.azure.com/#home).
 
 2. Select the Directory + Subscription icon in the portal toolbar, and then select the directory that contains your Azure AD B2C tenant.
 <p/>
 <img width="400" src="/ioet/time-tracker-ui/wiki/auth/assets/9.png">
+
 3. Choose **All services** in the top-left corner of the Azure portal, search for and select Azure AD B2C.
 [[assets/10.png]]
 4. Select **App registrations (Preview)**, and then select New registration.
@@ -136,7 +138,7 @@ The following restrictions apply to redirect URIs:
 
 9. Select **Register**.
 
-### Create implicit grant flow in Azure Active Directory B2C
+#### Create implicit grant flow in Azure AD B2C
 1. Sign in to the [Azure portal](https://portal.azure.com/#home).
 2. Select the Directory + Subscription icon in the portal toolbar, and then select the directory that contains your Azure AD B2C tenant.
 
@@ -167,6 +169,30 @@ The following restrictions apply to redirect URIs:
 10. Click **OK**
 
 11. Click **Create** to add the user flow. A prefix of _B2C_1_ is automatically appended to the name.
+
+12. Select the Directory + Subscription icon in the portal toolbar, and then select the directory that contains your Azure AD B2C tenant.
+<p/>
+<img width="400" src="/ioet/time-tracker-ui/wiki/auth/assets/9.png">
+
+13. Choose **All services** in the top-left corner of the Azure portal, search for and select Azure AD B2C.
+[[assets/10.png]]
+
+14. Select **App registrations (Preview)**, and then select the _time-tracker_  app that was created in [Creating a new app into Azure AD B2C](https://github.com/ioet/time-tracker-ui/wiki/Authentication-and-authorization-setup#creating-a-new-app-into-azure-ad-b2c).
+
+[[assets/19.png]]
+
+15. Go to the Authentication section.
+[[assets/20.png]]
+
+16. Go to the **Implicit grant** section and mark **Access token** and **ID tokens** as enabled.
+
+[[assets/21.png]]
+
+17. **Save** changes
+
+> - Reference: https://docs.microsoft.com/en-us/azure/active-directory-b2c/tutorial-create-user-flows
+
+
 
 ## Improvements
 
