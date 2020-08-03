@@ -1,2 +1,3 @@
 TimeTracker is an application created to replace T-sheets that is the product we are currently using to track the tasks engineers and **ioet** employees are working on.
 * [Road Map](https://github.com/ioet/time-tracker-ui/wiki/Time-Tracker-Road-Map)
+* [Authentication and Authorization Setup](https://github.com/ioet/time-tracker-ui/wiki/Authentication-and-authorization-setup)
