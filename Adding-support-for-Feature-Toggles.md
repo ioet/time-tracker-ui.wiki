@@ -8,25 +8,26 @@ We are going to have different scenarios to support **Feature Toggles** as follo
 2. Release a feature for a medium/large group of users
 
 ## Release a feature for a small group of users
-We are going to use this approach when we need to release a certain feature to a few users of our application. Following the Azure guidelines, the toggle will need to have the username as part of its name as follows:
+We are going to use this approach when we need to release a certain feature to a few users of our application. Following the Azure guidelines, the tag needs to have the unique identifier of one or a list of users separated by a delimiter, the toggle can have a specific endpoint or not (separated by `:`):
 
 
 | Key  |  Label | Value  |
 |---|---|---|
-| FeatureName:Username1  | Some toggle description here  | true/false  |
-| FeatureName:Username2  | Some toggle description here  | true/false  |
-| FeatureName:Username3  | Some toggle description here  | true/false  |
+| FeatureName:reportsEndPonit  | UUID-USER1;UUID-USER2  | true/false  |
+| FeatureName:profileEndPonit  | UUID-USER1  | true/false  |
+| FeatureName  | UUID-USER1;UUID-USER2  | true/false  |
 
 Using this approach, the code that is going to be executed will need to figure out if the user is contained as part of the `key`. If yes, depending on the feature toggle value the code will execute one or other instruction as needed.
 
 ## Release a feature for a medium/large group of users
 The above-mentioned solution does not work well when we have to consider many users. The solution can still work, but it is not ideal to create a huge amount of toggles to list many users following the above-mentioned convention. For this case, we will create one toggle using the following syntax:
 
+
 | Key  |  Label | Value  |
 |---|---|---|
-| FeatureName:GroupName  | Some toggle description here  | true/false  |
-|    |    |   |
-|    |    |   |
+| FeatureName:specificEndPoint  | GroupName  | true/false  |
+| FeatureName:specificEndPoint  | GroupName1;GroupName1  | true/false  |
+| FeatureName  | GroupName1;GroupName2  | true/false  |
 
 In this case, we are going to create a custom attribute `feature_role`. This attribute is going to be assigned to the users we want to be part of this testing group. Let's say we want to release one feature to the users: User1, User2, User3, User4..., UserN
 
