@@ -1,7 +1,7 @@
 # Feature Toggles
 Feature Toggles (often also referred to as Feature Flags) are a powerful technique, allowing teams to modify system behavior without changing code. (Taken from https://www.martinfowler.com/articles/feature-toggles.html)
 
-We are going to add support for **Feature Toggles** in the application to allow releasing certain functionality to a determined group of users so we can support "testing in production". The solution that we are going to use it's going to be provided by [this azure product](https://docs.microsoft.com/en-us/azure/azure-app-configuration/concept-feature-management).
+We are going to add support for **Feature Toggles** in the application to allow releasing certain functionality to a determined group of users so we can support "testing in production". The solution that we are going to use is going to be provided by [this azure product](https://docs.microsoft.com/en-us/azure/azure-app-configuration/concept-feature-management).
 
 We are going to have different scenarios to support **Feature Toggles** as follows:
 1. Release a feature for a small group of users
