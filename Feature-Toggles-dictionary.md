@@ -1,4 +1,4 @@
-| Toggle Name | Creation Date |   Expiration Date  |   Current Status   |   Ticket
+| Toggle Name | Creation Date |   Scope  |   Current Status   |   Ticket
 | ----------- | ----------- |-----------  | -----------  | -----------
 | testing      | 12/16/2020       | FrontEnd    |  Enabled     | https://ioetec.atlassian.net/browse/TT-49
 | ui-list-technologies   | 1/29/2021        | FrontEnd |  Enabled  |	https://ioetec.atlassian.net/browse/TT-106
