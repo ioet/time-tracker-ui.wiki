@@ -25,7 +25,7 @@ The set-up process mainly involves these steps:
 - [Create a new google application](https://github.com/ioet/time-tracker-ui/wiki/Authentication-and-authorization-setup#create-a-new-google-application).
 - [Configure Google as Identity provider for Azure AD B2C](https://github.com/ioet/time-tracker-ui/wiki/Authentication-and-authorization-setup#configure-google-as-identity-provider-for-azure-ad-b2c).
 - [Creating a new app into Azure AD B2C](https://github.com/ioet/time-tracker-ui/wiki/Authentication-and-authorization-setup#creating-a-new-app-into-azure-ad-b2c).
-- [Create implicit grant flow in Azure AD B2C](https://github.com/ioet/time-tracker-ui/wiki/Authentication-and-authorization-setup#create-implicit-grant-flow-in-azure-ad-b2c).
+- [Create Sign up and sign in (Recommended) grant flow in Azure AD B2C](https://github.com/ioet/time-tracker-ui/wiki/Authentication-and-authorization-setup#create-sign-up-and-sign-in-grant-flow-in-azure-ad-b2c).
 
 #### Azure AD B2C directory creation
 
@@ -138,7 +138,7 @@ The following restrictions apply to redirect URIs:
 
 9. Select **Register**.
 
-#### Create implicit grant flow in Azure AD B2C
+#### Create Sign up and sign in Recommended grant flow in Azure AD B2C
 1. Sign in to the [Azure portal](https://portal.azure.com/#home).
 2. Select the Directory + Subscription icon in the portal toolbar, and then select the directory that contains your Azure AD B2C tenant.
 
@@ -156,7 +156,7 @@ The following restrictions apply to redirect URIs:
 
 [[assets/16.png]]
 
-6. Enter a Name for the user flow. For example, **ioetec-implicit-grant-flow**.
+6. Enter a Name for the user flow. For example, **signup_login_recommended**.
 
 7. For Identity providers, select Email **ioet-google-idp**.
 8. For Identity providers, select **ioet-google-idp**.
@@ -169,8 +169,27 @@ The following restrictions apply to redirect URIs:
 10. Click **OK**
 
 11. Click **Create** to add the user flow. A prefix of _B2C_1_ is automatically appended to the name.
+    
+12. Then go to `Home>Azure AD B2C` in the `API Connectors` section.
+    
+[[assets/22.png]]
 
-12. Select the Directory + Subscription icon in the portal toolbar, and then select the directory that contains your Azure AD B2C tenant.
+And create an `API Connectors`
+
+[[assets/23.png]]
+
+Enter a name for the `API Connectors`. For example, **sign_up_validation**.
+The next fields name, Endpoint URL, username and password are given in the [Sign up Validation Azure Function]
+
+Then go to the users flow again, select the user flow that was recently created.
+
+Go to `API Connectors` section of the user flow and select the `API Conector` created in the previous step.
+
+[[assets/24.png]]
+
+And Save the changes.
+
+13. Select the Directory + Subscription icon in the portal toolbar, and then select the directory that contains your Azure AD B2C tenant.
 <p/>
 <img width="400" src="/ioet/time-tracker-ui/wiki/auth/assets/9.png">
 
