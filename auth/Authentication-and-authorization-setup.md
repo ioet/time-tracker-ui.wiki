@@ -158,8 +158,8 @@ The following restrictions apply to redirect URIs:
 
 6. Enter a Name for the user flow. For example, **signup_login_recommended**.
 
-7. For Identity providers, select Email **ioet-google-idp**.
-8. For Identity providers, select **ioet-google-idp**.
+7. For Local accounts, select `None`.
+8. For Identity providers, select `Google`.
 
 [[assets/17.png]]
 9. For *User attributes and claims*, choose the claims and attributes that you want to collect and send from the user during sign-up. For example, select Show more, and then choose **Return claims** for **Given name** , **Identity Provider**, **Identity Provider Access Token**, **Surname**, **User is new**, and **User's Object ID**.
@@ -178,8 +178,8 @@ And create an `API Connectors`
 
 [[assets/23.png]]
 
-Enter a name for the `API Connectors`. For example, **sign_up_validation**.
-The next fields name, Endpoint URL, username and password are given in the [Sign up Validation Azure Function]
+Enter a `Display name` for the `API Connectors`. For example, **sign_up_validation**.
+The next fields `Endpoint URL`, `Username` and `Password` are obtained from [Sign up Validation Azure Function]
 
 Then go to the users flow again, select the user flow that was recently created.
 
@@ -189,7 +189,7 @@ Go to `API Connectors` section of the user flow and select the `API Conector` cr
 
 And Save the changes.
 
-13. Select the Directory + Subscription icon in the portal toolbar, and then select the directory that contains your Azure AD B2C tenant.
+1.  Select the Directory + Subscription icon in the portal toolbar, and then select the directory that contains your Azure AD B2C tenant.
 <p/>
 <img width="400" src="/ioet/time-tracker-ui/wiki/auth/assets/9.png">
 
