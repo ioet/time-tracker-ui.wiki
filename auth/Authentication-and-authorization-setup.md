@@ -179,7 +179,7 @@ And create an `API Connectors`
 [[assets/23.png]]
 
 Enter a `Display name` for the `API Connectors`. For example, **sign_up_validation**.
-The next fields `Endpoint URL`, `Username` and `Password` are obtained from [Sign up Validation Azure Function]
+The next fields `Endpoint URL`, `Username` and `Password` are obtained from [Sign up Validation Azure Function](https://github.com/ioet/time-tracker-ui/wiki/Sign-up-Validation-with-Azure-Function)
 
 Then go to the users flow again, select the user flow that was recently created.
 

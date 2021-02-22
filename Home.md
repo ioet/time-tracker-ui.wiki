@@ -3,3 +3,4 @@ TimeTracker is an application created to replace T-sheets that is the product we
 * [Authentication and Authorization Setup](https://github.com/ioet/time-tracker-ui/wiki/Authentication-and-authorization-setup)
 * [Authentication Authorization plan for time tracker project](https://github.com/ioet/time-tracker-ui/wiki/Authentication-Authorization-plan-for-time-tracker-project)
 * [Feature Toggles dictionary](https://github.com/ioet/time-tracker-ui/wiki/Feature-Toggles-dictionary)
+* [Sign up Validation with Azure Function](https://github.com/ioet/time-tracker-ui/wiki/Authentication-and-authorization-setup)
