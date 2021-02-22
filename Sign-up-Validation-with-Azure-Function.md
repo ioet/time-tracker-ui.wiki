@@ -14,13 +14,13 @@ Operating System: Windows
 
 Then inside the Function App, it's necessary to create a function in the section `Funcions` on the sidebar.
 
-[[assets/25.png]]
+[[auth/assets/25.png]]
 
 We need to select `Add` then in `Development environment` select `Develop in portal`, now select an `HTTP trigger` template, authorization level `Function`, name it and create the function.
 
-[[assets/26.png]]
+[[auth/assets/26.png]]
 
 Then inside the function go to `Developer` section on `Code + Test` and change the content of the function with the `SignUpValidation` function located on [time-tracker-azure-functions](https://github.com/ioet/time-tracker-azure-functions) repository and save it.
 
-[[assets/27.png]]
+[[auth/assets/27.png]]
 
