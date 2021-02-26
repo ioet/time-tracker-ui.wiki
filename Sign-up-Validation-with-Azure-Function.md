@@ -12,7 +12,7 @@ Region: Central US
 Operating System: Windows
 ```
 
-> It's also possible to create a Function App with the `Windows` operating system. The main difference is that Windows allow  you to edit the functions online in the Azure Portal.
+> It's also possible to create a Function App with the `Linux` operating system. The main difference is that `Windows` allow  you to edit the functions online in the Azure Portal.
 
 Then inside the Function App, it's necessary to create a function in the section `Funcions` on the sidebar.
 
