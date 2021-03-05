@@ -28,4 +28,4 @@ Then inside the function go to `Developer` section on `Code + Test` and change t
 
 Finally, it's necessary to set `BASIC_AUTH_PASSWORD`, `BASIC_AUTH_USERNAME` and `EMAIL_ENABLED_FOR_REGISTRATION` as environment variables for the function in the following path: `Function App > Settings > Configuration`
 
-[[auth/assets/27.png]]
+[[auth/assets/28.png]]
