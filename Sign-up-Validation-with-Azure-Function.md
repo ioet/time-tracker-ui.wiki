@@ -14,9 +14,9 @@ Operating System: Windows
 
 > It's also possible to create a Function App with the `Linux` operating system. The main difference is that `Windows` allow  you to edit the functions online in the Azure Portal.
 
-Then inside the Function App, it's necessary to create a function in the section `Funcions` on the sidebar.
+Then inside the Function App, it's necessary to create a function in the section `Functions` on the sidebar.
 
-[[auth/assets/25.png]]
+[[auth/assets/25.png]
 
 We need to select `Add` then in `Development environment` select `Develop in portal`, now select an `HTTP trigger` template, authorization level `Function`, name it and create the function.
 
@@ -26,3 +26,6 @@ Then inside the function go to `Developer` section on `Code + Test` and change t
 
 [[auth/assets/27.png]]
 
+Finally, it's necessary to set `BASIC_AUTH_PASSWORD`, `BASIC_AUTH_USERNAME` and `EMAIL_ENABLED_FOR_REGISTRATION` as environment variables for the function in the following path: `Function App > Settings > Configuration`
+
+[[auth/assets/27.png]]
