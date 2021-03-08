@@ -1,10 +1,12 @@
-To bypass the problem with **Id_token** in necessary create a var of type subscribe
+The following instructions show an example about how to use Features Toggles in the UI project. Doing it so, we avoid the [issue of broken tests](https://ioetec.atlassian.net/browse/TT-152)
+
+First, create a var of type subscribe
 
 ```
   isEnableToggleSubscription: Subscription;
 ```
 
-To detect if **isFeatureToggleActivated** you can do use this method
+Then, to detect if **isFeatureToggleActivated** you can do use this method
 ```
   isFeatureToggleActivated() {
     return this.featureManagerService.isToggleEnabledForUser('ui-list-technologies').pipe(
