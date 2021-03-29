@@ -1,5 +1,5 @@
 # Strategy
-TimeTracker is an application created to replace T-sheets that is the product we are currently using to track the tasks engineers and **ioet** employees are working on. 
+The time tracker is now successfully replacing TSheets and is working for basic registration of time worked on a project by employee and the technologies used 
 
 The product is not intended to be a T-sheets copy, but an evolution that can make end-users’ life easier suggesting tasks that people have been working on during the last few days. Furthermore, customized reports can be integrated into the application to provide useful information for people interested in them. The first version of this product is going to be used by **ioet** but a multi-tenant support needs to be considered.
 
