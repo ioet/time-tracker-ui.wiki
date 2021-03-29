@@ -46,3 +46,7 @@ Time Tracker azure-functions [link to repository](https://github.com/ioet/time-t
    Azure CLI.
 ```
 
+### Tracking of tasks [link to Jira](https://ioetec.atlassian.net/secure/RapidBoard.jspa?projectKey=TT&rapidView=31)
+```
+   - Jira
+```
