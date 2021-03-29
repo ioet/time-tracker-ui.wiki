@@ -11,6 +11,15 @@ The application needs to provide the following functionalities:
 * Structure the data in a way that can be later explored to generate useful reports for people interested in them.
 * Add support for multi-tenancy.
 
+Immediate objectives
+* Technology and Staffing Dashboard
+* Staffing Application
+* Training project
+* Optimize costs
+
+Plans for the near future
+* Integrate with BambooHR
+* Reduce Time Tracker functionality to its basics
 # Timeframe
 The product construction is going to have different stages, each stage is intended to provide value for the product and it can be immediately tested and used by end-users. The following diagram shows the milestones that have been created for the product:
 
