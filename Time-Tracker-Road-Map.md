@@ -21,6 +21,12 @@ The application needs to provide the following functionalities:
 * Integrate with BambooHR: While we want to replace BambooHR in the future, there will be quite some time where we will use both the time tracker and new systems, and BambooHR.
 * Reduce Time Tracker functionality to its basics: The original time tracker software that we currently have should be reduced to just a time tracking application. Any additional functionality (reporting, user management) should be done by the new general dashboard application.
 
+# Plans for the not-so-near future
+- mobile app
+- make this a generic multi-tenant platform that we can use as a basic project for new clients
+- Replace BambooHR
+- Implement the original bpm plans
+
 # Timeframe
 The product construction is going to have different stages, each stage is intended to provide value for the product and it can be immediately tested and used by end-users. The following diagram shows the milestones that have been created for the product:
 
