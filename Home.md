@@ -22,11 +22,12 @@ How implement a feature toggle.
 This project have the next repositories:
 
 Time Tracker UI
-```Angular.js v10
-   code-dev
-   Karma-jasmine
-   CI/CD with github Actions
-   semantic-release
+```
+   - Angular.js v10
+   - code-dev
+   - Karma-jasmine
+   - CI/CD with github Actions
+   - semantic-release
 ```
  * [time-tracker-ui](https://github.com/ioet/time-tracker-ui)
 
