@@ -12,7 +12,6 @@ How implement a feature toggle.
 * [Video: using Feature toggles in the Time tracker](https://drive.google.com/file/d/14RENdopVrfOeBS5ptdo-yrRkgJbc-gJ1/view)
 * [Feature toggle unsubscribe](https://github.com/ioet/time-tracker-ui/wiki/Feature-toggle--unsubscribe)
 
-
 ### Authentication and Authorization Setup.
 * [Authentication and Authorization Setup](https://github.com/ioet/time-tracker-ui/wiki/Authentication-and-authorization-setup)
 * [Authentication Authorization plan for time tracker project](https://github.com/ioet/time-tracker-ui/wiki/Authentication-Authorization-plan-for-time-tracker-project)
@@ -21,7 +20,7 @@ How implement a feature toggle.
 ### Repositories
 This project have the next repositories:
 
-Time Tracker UI
+Time Tracker UI [link to repository](https://github.com/ioet/time-tracker-ui)
 ```
    - Angular.js v10
    - code-dev
@@ -29,11 +28,21 @@ Time Tracker UI
    - CI/CD with github Actions
    - semantic-release
 ```
- * [time-tracker-ui](https://github.com/ioet/time-tracker-ui)
 
-Time Tracker backend with: Python v3, Pytest, flask, CI/CD with Azure CLI, semantic-release
- * [time-tracker-backend](https://github.com/ioet/time-tracker-backend)
+Time Tracker backend [link to repository](https://github.com/ioet/time-tracker-backend)
+```
+   - Python v3
+   - Pytest
+   - flask
+   - CI/CD with Azure CLI
+   - semantic-release
+```
 
-Time Tracker azure-functions with: NodeJS 10, Serverless, Azure CLI.
- * [time-tracker-azure-functions](https://github.com/ioet/time-tracker-azure-functions)
+
+Time Tracker azure-functions [link to repository](https://github.com/ioet/time-tracker-azure-functions) 
+```
+   NodeJS 10
+   Serverless
+   Azure CLI.
+```
 
