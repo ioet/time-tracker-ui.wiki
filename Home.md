@@ -50,7 +50,7 @@ Time Tracker azure-functions [link to repository](https://github.com/ioet/time-t
    Azure CLI.
 ```
 
-### Tracking of tasks 
+## Tracking of tasks 
 We are using Jira software, with week-long sprints [link to Jira](https://ioetec.atlassian.net/secure/RapidBoard.jspa?projectKey=TT&rapidView=31)
 
 
