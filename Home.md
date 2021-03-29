@@ -1,14 +1,14 @@
 The time tracker is now successfully replacing TSheets and is working for basic registration of time worked on a project by employee and the technologies used.
 
 Before getting started with Time Tracker, check this link first
-* [Road Map](https://github.com/ioet/time-tracker-ui/wiki/Time-Tracker-Road-Map)
+[Road Map](https://github.com/ioet/time-tracker-ui/wiki/Time-Tracker-Road-Map)
 
 In the project we are using `Feature Toggles` to implement new features, we can test this `Feature Toggles` with specific users.
 To have a record of "Feature toggles", we have a dictionary in order to record new "Feature toggles" created.
-* [Feature Toggles dictionary](https://github.com/ioet/time-tracker-ui/wiki/Feature-Toggles-dictionary)
+[Feature Toggles dictionary](https://github.com/ioet/time-tracker-ui/wiki/Feature-Toggles-dictionary)
 
 How implement a feature toggle.
-* [Feature toggle unsubscribe](https://github.com/ioet/time-tracker-ui/wiki/Feature-toggle--unsubscribe)
+[Feature toggle unsubscribe](https://github.com/ioet/time-tracker-ui/wiki/Feature-toggle--unsubscribe)
 
 
 * [Authentication and Authorization Setup](https://github.com/ioet/time-tracker-ui/wiki/Authentication-and-authorization-setup)
