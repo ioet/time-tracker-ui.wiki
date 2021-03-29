@@ -17,3 +17,15 @@ How implement a feature toggle.
 * [Authentication and Authorization Setup](https://github.com/ioet/time-tracker-ui/wiki/Authentication-and-authorization-setup)
 * [Authentication Authorization plan for time tracker project](https://github.com/ioet/time-tracker-ui/wiki/Authentication-Authorization-plan-for-time-tracker-project)
 * [Sign up Validation with Azure Function](https://github.com/ioet/time-tracker-ui/wiki/Sign-up-Validation-with-Azure-Function)
+
+### Repositories
+This project have the next repositories:
+Time Tracker UI with: Angular.js v10, code-dev, Karma-jasmine, CI/CD with github Actions, semantic-release
+ * [time-tracker-ui](https://github.com/ioet/time-tracker-ui)
+
+Time Tracker backend with: Python v3, Pytest, flask, CI/CD with Azure CLI, semantic-release
+ * [time-tracker-backend](https://github.com/ioet/time-tracker-backend)
+
+Time Tracker azure-functions with: NodeJS 10, Serverless, Azure CLI.
+ * [time-tracker-azure-functions](https://github.com/ioet/time-tracker-azure-functions)
+
