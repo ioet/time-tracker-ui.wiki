@@ -17,6 +17,10 @@ How implement a feature toggle.
 * [Authentication Authorization plan for time tracker project](https://github.com/ioet/time-tracker-ui/wiki/Authentication-Authorization-plan-for-time-tracker-project)
 * [Sign up Validation with Azure Function](https://github.com/ioet/time-tracker-ui/wiki/Sign-up-Validation-with-Azure-Function)
 
+### Diagrams of Infrastructure
+* []()
+
+
 # Repositories
 This project have the next repositories:
 
