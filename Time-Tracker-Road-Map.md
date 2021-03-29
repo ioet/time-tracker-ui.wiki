@@ -11,15 +11,16 @@ The application needs to provide the following functionalities:
 * Structure the data in a way that can be later explored to generate useful reports for people interested in them.
 * Add support for multi-tenancy.
 
-Immediate objectives
-* Technology and Staffing Dashboard
-* Staffing Application
-* Training project
-* Optimize costs
+# Immediate objectives
+* Technology and Staffing Dashboard: Based on the data we get from the time tracker, we should be able to create a dashboard with advanced reporting functionality, based on the hours, projects, and technologies that a user registers.
+* Staffing Application: In order for the dashboard to work, we need a simple way to assign a person to a project of a client.
+* Training project: For both new junior hires and interns, as well as ioet Members of Technical Staff, the project shall be a place for training.
+* Optimize costs: Currently we have a high monthly Azure bill.
 
-Plans for the near future
-* Integrate with BambooHR
-* Reduce Time Tracker functionality to its basics
+# Plans for the near future
+* Integrate with BambooHR: While we want to replace BambooHR in the future, there will be quite some time where we will use both the time tracker and new systems, and BambooHR.
+* Reduce Time Tracker functionality to its basics: The original time tracker software that we currently have should be reduced to just a time tracking application. Any additional functionality (reporting, user management) should be done by the new general dashboard application.
+
 # Timeframe
 The product construction is going to have different stages, each stage is intended to provide value for the product and it can be immediately tested and used by end-users. The following diagram shows the milestones that have been created for the product:
 
