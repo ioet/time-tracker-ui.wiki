@@ -1,8 +1,12 @@
 ## Road Map
 The time tracker is now successfully replacing TSheets and is working for basic registration of time worked on a project by employee and the technologies used. Before getting started with Time Tracker, check this link first [Road Map](https://github.com/ioet/time-tracker-ui/wiki/Time-Tracker-Road-Map)
 
-## Diagrams of Infrastructure
-* []()
+## Time tracker architecture
+* [Context Diagram](https://lucid.app/lucidchart/8d5072d2-66ce-444e-8d80-e333342159f3/edit?referringApp=slack&shared=true&page=0_0#)
+* [Containers Diagram](https://lucid.app/lucidchart/8d5072d2-66ce-444e-8d80-e333342159f3/edit?referringApp=slack&shared=true&page=q9gMrgQA3RfD#)
+* [API Gateway Components diagram ( proposal)](https://lucid.app/lucidchart/8d5072d2-66ce-444e-8d80-e333342159f3/edit?referringApp=slack&shared=true&page=M9gMpZn~4KQz#)
+*[Deployment (In progress)] (https://lucid.app/lucidchart/8d5072d2-66ce-444e-8d80-e333342159f3/edit?referringApp=slack&shared=true&page=G6dSba58Fv5t#)
+* [Backend Time tracker]()
 
 ## Feature Toggles
 In the project we are using `Feature Toggles` to implement new features, we can test this `Feature Toggles` with specific users.
