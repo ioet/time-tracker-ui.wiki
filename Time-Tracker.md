@@ -7,7 +7,7 @@ The time tracker is now successfully replacing TSheets and is working for basic 
 
 * [API Gateway Components diagram - proposal](https://lucid.app/lucidchart/8d5072d2-66ce-444e-8d80-e333342159f3/edit?referringApp=slack&shared=true&page=M9gMpZn~4KQz#).
 
-*[Deployment - In progress](https://lucid.app/lucidchart/8d5072d2-66ce-444e-8d80-e333342159f3/edit?referringApp=slack&shared=true&page=G6dSba58Fv5t#).
+* [Deployment - In progress](https://lucid.app/lucidchart/8d5072d2-66ce-444e-8d80-e333342159f3/edit?referringApp=slack&shared=true&page=G6dSba58Fv5t#).
 * [Backend Time tracker]()
 
 ## Feature Toggles
