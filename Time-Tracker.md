@@ -13,6 +13,7 @@ The time tracker is now successfully replacing TSheets and is working for basic 
 ## Feature Toggles
 In the project we are using `Feature Toggles` to implement new features, we can test this `Feature Toggles` with specific users.
 To have a record of "Feature toggles", we have a dictionary in order to record new "Feature toggles" created.
+* [Adding support for Feature Toggles](https://github.com/ioet/time-tracker-ui/wiki/Adding-support-for-Feature-Toggles)
 * [Feature Toggles dictionary](https://github.com/ioet/time-tracker-ui/wiki/Feature-Toggles-dictionary)
 
 How implement a feature toggle.
