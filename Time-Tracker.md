@@ -18,7 +18,7 @@ To have a record of "Feature toggles", we have a dictionary in order to record n
 
 How implement a feature toggle.
 * [Video: using Feature toggles in the Time tracker](https://drive.google.com/file/d/14RENdopVrfOeBS5ptdo-yrRkgJbc-gJ1/view)
-* [Feature toggle unsubscribe](https://github.com/ioet/time-tracker-ui/wiki/Feature-toggle--unsubscribe)
+* [Feature toggle unsubscribe](https://github.com/ioet/time-tracker-ui/wiki/Use-of-Feature-Toggles)
 
 ## Authentication and Authorization Setup.
 * [Authentication and Authorization Setup](https://github.com/ioet/time-tracker-ui/wiki/Authentication-and-authorization-setup)
