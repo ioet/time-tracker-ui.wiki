@@ -57,6 +57,8 @@ Time Tracker azure-functions [link to repository](https://github.com/ioet/time-t
    Azure CLI.
 ```
 
+***Note:*** The configuration and the versions used are in the REAME.md of each repository. 
+
 ## Tracking of tasks 
 We are using Jira software, with week-long sprints [link to Jira](https://ioetec.atlassian.net/secure/RapidBoard.jspa?projectKey=TT&rapidView=31)
 
