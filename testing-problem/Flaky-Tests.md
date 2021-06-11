@@ -8,11 +8,11 @@ Currently, when attempting to run the tests, some of them randomly fail, and sho
 
 **First time when running tests.**
 
-![Problema 1](assets/problem-1.png)
+[[assets/problem-1.png]]
 
 **Second time when running tests.**
 
-![Problema 2](assets/problem-2.png)
+[[assets/problem-2.png]]
 
 As can be seen in the images above, each time the tests are run, the errors they produce are different.
 
@@ -24,9 +24,9 @@ Tests randomly fail for these two main reasons:
 
 **Example:**
 
-![Seed Example1](assets/seed-example-1.png)
+[[assets/seed-example-1.png]]
 
-![Seed Example 2](assets/seed-example-2.png)
+[[assets/seed-example-2.png]]
 
 2. When using asynchronous functionalities in our tests such as '[waitForAsync()](https://angular.io/guide/testing-components-scenarios#component-with-async-service)', It causes the code to run in a special asynchronous test zone, for this reason, this type of functionality must be used appropriately.
 
