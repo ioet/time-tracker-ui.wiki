@@ -34,7 +34,7 @@ Tests randomly fail for these two main reasons:
 
 The seed works as follows:
 
-![Seed funtionality](assets/seed.png)
+[[assets/seed.png]]
 
 As can be seen in the previous image, each time the tests are executed, a new seed is generated and it alters the order in which the test files are executed.
 
@@ -208,4 +208,12 @@ The third approach is the most ideal and at the same time the most complicated, 
 
 ## Selected Approach
 
-After a technical meeting with Time Tracker's development team, it was decided to opt for [First Approach](#first-approach) and it was also decided to develop a plan for achieving the [Third Approach](#third-approach)
+After a technical meeting with Time Tracker's development team, it was decided to opt for [First Approach](#first-approach) and it was also decided to develop a plan for achieving the [Third Approach](#third-approach), execute the next steps:
+
+1. Quality Strategy
+
+2. Test Strategy
+
+## Notes
+
+**The first approach is currently in production**, you can see the related [PR](https://github.com/ioet/time-tracker-ui/pull/698#issue-667395627).
