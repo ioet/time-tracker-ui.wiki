@@ -44,7 +44,7 @@ After an analysis, it was possible to identify the components, services, provide
 
 It can be seen in the following image:
 
-![Root Problem](assets/root-problem.png)
+[[assets/root-problem.png]]
 
 ## Possible Solutions
 
