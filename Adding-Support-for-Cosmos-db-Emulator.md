@@ -51,13 +51,13 @@ export DATABASE_ACCOUNT_URI=URL_EMULATOR
 export DATABASE_MASTER_KEY=DATABASE_KEY
 ```
 7.  Finally you have to create the cosmos containers to use the database.
-to do this,** MAKE SURE TO USE THE CORRECT ENV VARIABLES**, and use the script  cosmosdb-emulator/init_emulator_db.py.
+to do this, **MAKE SURE TO USE THE CORRECT ENV VARIABLES**, and use the script  [cosmosdb-emulator/init_emulator_db.py](https://github.com/ioet/time-tracker-backend/blob/TT-265-Cosmosdb-Emulator/cosmosdb-emulator/init_emulator_db.py).
 
 8. You can do your testing and create documents in the emulated database!!
 
 ## Support for docker-compose and Cosmosdb emulator
 
-To build the development environment in docker compose, we use Alpine Linux 3.9 as you can see in the Dockerfile.dev, and the volumes in the repository are shared with the container. To use the emulator in Alpine linux, the process is slightly different:
+To build the development environment in docker compose, two containers are created: One with the cosmosdb emulator and the other with the backend project. The first container is defined as the service `cosmosdb` and the second is defined as `api` service in the [docker-compose.yml](https://github.com/ioet/time-tracker-backend/blob/TT-265-Cosmosdb-Emulator/docker-compose.yml) file. For the api service, Alpine Linux 3.9 is used as you can see in the [Dockerfile.dev](https://github.com/ioet/time-tracker-backend/blob/TT-265-Cosmosdb-Emulator/Dockerfile.dev), and the volumes in the repository are shared with the container. To use the emulator in Alpine linux, the [SSL Installation process](#install-the-certificate) is slightly different:
 Instead of step 3 and 4 you should do:
 
 ```
@@ -69,8 +69,11 @@ And in step 5, the environment variable should be:
 ```
 export REQUESTS_CA_BUNDLE=/etc/ssl/certs/
 ```
+#### [entrypoint.sh](https://github.com/ioet/time-tracker-backend/blob/TT-265-Cosmosdb-Emulator/cosmosdb-emulator/entrypoint.sh)
+The api container has to wait until the database is ready, for that reason, we create the [entrypoint.sh](https://github.com/ioet/time-tracker-backend/blob/TT-265-Cosmosdb-Emulator/cosmosdb-emulator/entrypoint.sh). This script runs before the `api `service and ensures that the db emulator is ready before starting the flask application. 
+
 ### Running in docker compose
-Create the .env file with the bash variables on -Set environment variables- section in the readme and add the following variable:
+Create the .env file with the bash variables on [Set environment variables section](https://github.com/ioet/time-tracker-backend/tree/TT-265-Cosmosdb-Emulator#set-environment-variables) in the readme and add the following variable:
 
 ```bash
 export REQUESTS_CA_BUNDLE=/etc/ssl/certs/
@@ -92,7 +95,7 @@ To run the test you should start a new terminal and run:
 ```bash
 docker exec -it time-tracker-backend_api_1 ash
 ```
-and follow the steps in the Readme
+and follow the steps in the [Readme](https://github.com/ioet/time-tracker-backend/tree/TT-265-Cosmosdb-Emulator#test)
 
 To stop the docker-compose environment you can do Ctr-C or from other terminal:
 ```bash
