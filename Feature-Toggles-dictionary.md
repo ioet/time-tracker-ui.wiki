@@ -3,4 +3,5 @@
 | testing      | 12/16/2020       | FrontEnd    |  Enabled     | https://ioetec.atlassian.net/browse/TT-49
 | ui-list-technologies   | 1/29/2021        | FrontEnd |  Enabled  |	https://ioetec.atlassian.net/browse/TT-106
 | switch-group   | 30/03/2021        | FrontEnd |  Disable  |	https://github.com/ioet/time-tracker-ui/pull/654
-| exponential-growth | 22/7/2021  | FrontEnd | Enabled | https://github.com/ioet/time-tracker-ui/pull/637/commits/480f0332328b126c9b3a56a64bada1a9fd4caf05
+| exponential-growth | 17/02/2021  | FrontEnd | Enabled | https://github.com/ioet/time-tracker-ui/pull/637/commits/480f0332328b126c9b3a56a64bada1a9fd4caf05
+|feature-toggle-in-cookies | Enabled | FrontEnd | https://github.com/ioet/time-tracker-ui/pull/689
