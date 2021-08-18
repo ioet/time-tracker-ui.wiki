@@ -5,3 +5,4 @@
 | switch-group   | 30/03/2021        | FrontEnd |  Disable  |	https://github.com/ioet/time-tracker-ui/pull/654
 | exponential-growth | 17/02/2021  | FrontEnd | Enabled | https://github.com/ioet/time-tracker-ui/pull/637/commits/480f0332328b126c9b3a56a64bada1a9fd4caf05
 |feature-toggle-in-cookies | 30/04/2021 | FrontEnd  | Enabled | https://github.com/ioet/time-tracker-ui/pull/689
+|find_all_version | 29/04/2021  | BackEnd| Disable | https://github.com/ioet/time-tracker-backend/pull/282/files
