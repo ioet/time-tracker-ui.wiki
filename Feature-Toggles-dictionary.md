@@ -9,4 +9,4 @@
 |switch-group|29/04/2021| FrontEnd |Enabled| https://github.com/ioet/time-tracker-ui/pull/673/
 |time-tracker-calendar |14/07/2021|FrontEnd|Enabled| https://github.com/ioet/time-tracker-ui/pull/703
 |ui-list-test-users|29/04/2021 | FrontEnd | Disabled |https://github.com/ioet/time-tracker-ui/pull/673/files
-|update-entries||||
+|update-entries| 16/04/2021| FrontEnd | Enabled | https://github.com/ioet/time-tracker-ui/pull/663
